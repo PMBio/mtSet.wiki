@@ -2,7 +2,7 @@
 
 ## Preprocessing
 
-Before getting started, we have to compute sample-to-sample genetic covariance matrix, assign the markers to windows and estimate the trait-to-trait covariance matrices on the null model.
+Before getting started, we have to compute the sample-to-sample genetic covariance matrix, assign the markers to windows and estimate the trait-to-trait covariance matrices on the null model.
 
 
 ### Computing the Covariance Matrix
