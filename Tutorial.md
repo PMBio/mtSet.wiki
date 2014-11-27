@@ -27,4 +27,7 @@ where
 * _wfile_ is the name of the output matrix. If not specified, the file is saved as bfile.window_size.wnd in the current folder. Each window is stored in one line having the following format:
 
 | Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+
+
     Index     Chromosome      Startposition     Stopposition      Index of Startposition     Number of SNPs
