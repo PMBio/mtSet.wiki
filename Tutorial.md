@@ -38,6 +38,7 @@ where
 * _plot_windows_  if the flag is set, a histogram over the number of markers within a window is generated and saved as wfile.pdf.
 
 Here, we provided the commands to execute these three operations individually. However, it is also possible to combine all three steps in a single command:
+
     python preprocess.py --compute_covariance --fit_null --precompute_windows ...
 
 
