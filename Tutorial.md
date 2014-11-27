@@ -26,7 +26,7 @@ where
 * _window_size_ is the size of the window (in basepairs). The default value is 100kb.
 * _wfile_ is the name of the output matrix. If not specified, the file is saved as bfile.window_size.wnd in the current folder. Each window is stored in one line having the following format:
 
-    Index Chromosome  Start Position Stop Position Index of Startposition   Number of SNPs
+    Index Chromosome     Start Position     Stop Position     Index of Startposition     Number of SNPs
 
 
 
