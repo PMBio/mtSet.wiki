@@ -37,6 +37,8 @@ where
 * _wfile_ is the name of the output file. If not specified, the file is saved as bfile.window_size.wnd in the current folder. Each window is stored in one line having the following format: index, chromosome, start position, stop position, index of startposition and number of SNPs.
 * _plot_windows_  if the flag is set, a histogram over the number of markers within a window is generated and saved as wfile.pdf.
 
+### Merging the preprocessing steps
+
 Here, we provided the commands to execute the three preprocessing operations individually. However, it is also possible to combine all three steps in a single command:
 
     python preprocess.py --compute_covariance --fit_null --precompute_windows ...
