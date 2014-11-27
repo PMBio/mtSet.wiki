@@ -14,20 +14,26 @@ where
 * _cfile_ is the name of the output file. If none is specified, the covariance matrix will be written to bfile.cov in the current folder. If a filename is specified, the suffix .cov is automically added. The identifiers of the individuals are written to the file cfile.cov.id, located in the same folder as the .cov-file.
 
 ### Fitting the null model
+To efficiently apply mtSet, it is neccessary to compute the null model (relatedness component only) beforehand. This can be done with the following command:
 
+     python preprocess.py --fit_null --bfile bfile --cfile cfile --nfile nfile --pfile pfile
+
+where
+* _bfile_ is the name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
+* _cfile_ is the name of the covariance file (cfile.cov).
+* _nfile_ is the name of the output file. The estimated parameters are saved in nfile.p0, the trait-to-trait genetic covariance matrix in nfile.cg0 and the trait-to-trait residual covariance matrix in nfile.cn0.
+* _pfile_ is the name of the phenotype file. 
 
 ### Precomputing the windows
 For applying our set test, the markers have to be assigned to windows. We provide a method that splits the genome in windows of fixed sizes:
 
-    python preprocess.py --precompute_windows --bfile bfile --wfile wfile --window_size window_size --plot_windows plot_windows 
+    python preprocess.py --precompute_windows --bfile bfile --wfile wfile --window_size window_size --plot_windows 
 
 where
 * _bfile_ is the name of of the binary bed file (bfile.bim is required).
 * _window_size_ is the size of the window (in basepairs). The default value is 100kb.
-* _wfile_ is the name of the output matrix. If not specified, the file is saved as bfile.window_size.wnd in the current folder. Each window is stored in one line having the following format, having the following columns: index, chromosome, start Position, stop position, index of startposition and number of SNPs.
-
-fa
-
+* _wfile_ is the name of the output file. If not specified, the file is saved as bfile.window_size.wnd in the current folder. Each window is stored in one line having the following format: index, chromosome, start position, stop position, index of startposition and number of SNPs.
+* _plot_windows_  if the flag is set, a histogram over the number of markers within a window is generated and saved as wfile.pdf.
 
 
 
