@@ -6,6 +6,7 @@ The implementation is in Python and builds on the Gaussian process toolbox in py
 
 # Links
 * [Example Usage](https://github.com/PMBio/mtSet/wiki/Example-Usage)
+* [Tutorial](https://github.com/PMBio/mtSet/wiki/Tutorial)
 
 # Developers
 * Francesco Paolo Casale
