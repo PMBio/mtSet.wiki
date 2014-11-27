@@ -5,6 +5,8 @@ Set tests are a powerful approach for genome-wide association testing between gr
 The implementation is in Python and builds on the Gaussian process toolbox in pygp (https://github.com/PMBio/pygp) and the linear mixed model library LIMIX (https://pypi.python.org/pypi/limix).
 
 # Links
+https://github.com/PMBio/mtSet/wiki/Example-Usage
+
 
 # Developers
 * Francesco Paolo Casale
