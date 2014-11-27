@@ -24,9 +24,7 @@ For applying our set test, the markers have to be assigned to windows. We provid
 where
 * _bfile_ is the name of of the binary bed file (bfile.bim is required).
 * _window_size_ is the size of the window (in basepairs). The default value is 100kb.
-* _wfile_ is the name of the output matrix. If not specified, the file is saved as bfile.window_size.wnd in the current folder. Each window is stored in one line having the following format:
-
-    Index     Chromosome     Start Position     Stop Position     Index of Startposition     Number of SNPs
+* _wfile_ is the name of the output matrix. If not specified, the file is saved as bfile.window_size.wnd in the current folder. Each window is stored in one line having the following format, having the following columns: Index, Chromosome, Start Position, Stop Position, Index of Startposition and Number of SNPs.
 
 fa
 
