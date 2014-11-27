@@ -2,6 +2,9 @@
 
 ## Preprocessing
 
+Before getting started, we have to compute sample-to-sample genetic covariance matrix, assign the markers to windows and estimate the trait-to-trait covariance matrices on the null model.
+
+
 ### Computing the Covariance Matrix
 The covariance matrix can be pre-computed by using plink, either using the standard plink software or using our python interface to it:
 
