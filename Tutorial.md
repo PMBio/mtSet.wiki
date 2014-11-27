@@ -17,7 +17,7 @@ where
 * _cfile_ is the name of the output file. If none is specified, the covariance matrix will be written to bfile.cov in the current folder. If a filename is specified, the suffix .cov is automically added. The identifiers of the individuals are written to the file cfile.cov.id, located in the same folder as the .cov-file.
 
 ### Fitting the null model
-To efficiently apply mtSet, it is neccessary to compute the null model (relatedness component only) beforehand. This can be done with the following command:
+To efficiently apply mtSet, it is neccessary to compute the null model beforehand. This can be done with the following command:
 
      python preprocess.py --fit_null --bfile bfile --cfile cfile --nfile nfile --pfile pfile
 
