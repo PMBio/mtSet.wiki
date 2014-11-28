@@ -9,7 +9,7 @@ Creating output folder:
 
 Generating covariance matrix:
 
-    python preprocess.py --compute_covariance --bfile data/1000G_chr22/chrom22 --cfile out/chrom22 --sim_type RRM
+    ./bin/mtSet_preprocess --compute_covariance --bfile data/1000G_chr22/chrom22 --cfile out/chrom22 --sim_type RRM
 
 Simulating phenotype:
 
