@@ -1,6 +1,6 @@
 ## Running mtSet
 
-Once the preprocessing step has been used to obtain the genetic relatedness matrix, to fit the null model and to identify the genetic regions to consider in the analysis, the set test can be run by the following analysis script:
+Once the preprocessing step has been used to obtain the genetic relatedness matrix, to fit the null model and to identify the genetic regions to be considered in the analysis, the set test can be run by the following analysis script:
 
      ./mtSet_analyze --bfile bfile --cfile cfile --pfile pfile --nfile nfile --wfile wfile --minSnps minSnps --start_wnd start_wnd --end_wnd end_wnd --outdir odir
 
