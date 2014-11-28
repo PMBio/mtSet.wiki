@@ -17,7 +17,22 @@ Simulating phenotype:
 
 Fitting the null model:
 
-    python preprocess.py --fit_null --bfile data/1000G_chr22/chrom22 --cfile out/chrom22 --pfile out/pheno.sim.phe --nfile out/null.sim
+    ./mtSet_preprocess --fit_null --bfile data/1000G_chr22/chrom22 --cfile out/chrom22 --pfile out/pheno.sim.phe --nfile out/null.sim
+
+Running the analysis on the true genotypes:
+
+    ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 0 --end_wnd 5
+    ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 5 --end_wnd 10
+
+Running the analysis on permuted genotypes:
+
+    for i in `seq 0 1`;
+    do
+    ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 0 --end_wnd 5 --perm $i
+    ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 5 --end_wnd 10 --perm $i
+    done
+
+
 
 a
 
