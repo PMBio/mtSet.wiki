@@ -4,7 +4,7 @@ Our software package also includes a command-line simulator that allows to gener
 
 The simulator requires as input the genotypes and the relatedness component:
 
-    python simulate_pheno.py --bfile bfile --cfile cfile --pfile pfile
+    ./mtSet_simPheno --bfile bfile --cfile cfile --pfile pfile
 
 where
 * _bfile_ is the name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
