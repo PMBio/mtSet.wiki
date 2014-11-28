@@ -1,6 +1,6 @@
 # Installation Instructions
 
-mtSet requires LIMIX (https://pypi.python.org/pypi/limix). The easiest way to install LIMIX is
+mtSet requires [LIMIX](https://pypi.python.org/pypi/limix). The easiest way to install LIMIX is
 
     pip install limix
   
