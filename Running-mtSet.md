@@ -14,4 +14,4 @@ where
 * _start_wnd_ is the index of the start window
 * _end_wnd_ is the index of the end window
 * _minSnps_ if set only windows containing at least _minSnps_ are considered in the analysis
-* _odir_ is the directory where results are exported. The results are exported in the folder _odir_/_perm_ if a permutation seed has been set, otherwise in the folder _odir_/test. The output file is named _start_wnd_end_wnd_.res and contains results in the following format: window index, chromosome, start position, stop position, index of startposition, number of SNPs and log likelihood ratio.
+* _odir_ is the directory to which the results are exported. The results are exported in the folder _odir_/_perm_ if a permutation seed has been set, otherwise in the folder _odir_/test. The output file is named _start_wnd_end_wnd_.res and contains results in the following format: window index, chromosome, start position, stop position, index of startposition, number of SNPs and log likelihood ratio.
