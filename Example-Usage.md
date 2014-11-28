@@ -32,9 +32,11 @@ Running the analysis on permuted genotypes:
     ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 5 --end_wnd 10 --perm $i
     done
 
+Postprocessing:
+
+    ./mtSet_postprocess --resdir $OUTDIR --outfile $OUTFILE 
 
 
-a
 
 
 ***
