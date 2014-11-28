@@ -3,21 +3,29 @@
 In the following, we give a brief example on how to use mtSet. As a case study, we use the genotypes from the 1000 project (Phase1, 1092 individuals, restricted to chromosome 22)[1] and simulated phenotypes.
 The genotypes can be found in _data/1000G_chrom22_.
 
-Go to the bin folder and create the output folder:
+Go to the bin folder, create the output folder and set the filenames:
 
     mkdir out
+    BFILE=./../data/1000G_chr22/chrom22
+    CFILE=./out/chrom22
+    PFILE=./out/pheno
+    WFILE=./out/windows
+    NFILE=./out/null
+    WSIZE=10000
+    OUTDIR=./out/results
+    OUTFILE=./out/final
 
 Generating covariance matrix:
 
-    ./mtSet_preprocess --compute_covariance --bfile ./../data/1000G_chr22/chrom22 --cfile out/chrom22 --sim_type RRM
+    ./mtSet_preprocess --compute_covariance --bfile $BFILE --cfile $CFILE 
 
 Simulating phenotype:
 
-    ./mtSet_simPheno --bfile ./../data/1000G_chr22/chrom22 --cfile out/chrom22 --pfile out/pheno
+    ./mtSet_simPheno --bfile $BFILE --cfile $CFILE --pfile $PFILE
 
 Fitting the null model:
 
-    ./mtSet_preprocess --fit_null --bfile data/1000G_chr22/chrom22 --cfile out/chrom22 --pfile out/pheno.sim.phe --nfile out/null.sim
+    ./mtSet_preprocess --precompute_windows --fit_null --bfile $BFILE --cfile $CFILE --pfile $PFILE --wfile $WFILE --nfile $NFILE --window_size $WSIZE --plot_windows 
 
 Running the analysis on the true genotypes:
 
