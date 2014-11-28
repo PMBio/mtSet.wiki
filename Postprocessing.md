@@ -1,4 +1,4 @@
-# Postprocessing
+## Postprocessing
 
 After running mtSet, the following script can be used to merge the result files and estimate the p-values (p-values are obtained by a parametric fit of the test statistics): 
 
