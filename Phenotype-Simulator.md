@@ -14,7 +14,25 @@ If pfile is not specified, the files are saved in the current folder having an a
 
 By changing the following parameters
 
-XXX
+_--seed_ (default: 0, int)
+
+_--nTraits_ (default:4, int)
+
+_--windowSize_ (default:1.5e4, int)
+
+_--vTotR_ (default:01, float)
+
+_--nCausalR_ (default=10, int)
+
+_--pCommonR_ (default=0.8, float)
+
+_--vTotBg_ (default=0.4, float)
+
+_--pHidden_ (default=0.6, float)
+
+_--pCommon_ (default=0.8, float)
+
+
 
 different genetic architectures can be simulated and, in particular, the simulation experiments of our paper can be reproduced.
 
