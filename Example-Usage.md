@@ -45,7 +45,7 @@ Postprocessing:
     ./mtSet_postprocess --resdir $OUTDIR --outfile $OUTFILE 
 
 
-
+All commands can be executed at once when executing the script ./example.sh
 
 ***
 [1]: Genomes Project, C. et al. An integrated map of genetic variation from 1,092 human genomes. _Nature_ **491**, 56-65 (2012).
