@@ -14,25 +14,18 @@ If pfile is not specified, the files are saved in the current folder having an a
 
 By changing the following parameters
 
-_--seed_ (default: 0, int)
 
-_--nTraits_ (default:4, int)
-
-_--windowSize_ (default:1.5e4, int)
-
-_--vTotR_ (default:01, float)
-
-_--nCausalR_ (default=10, int)
-
-_--pCommonR_ (default=0.8, float)
-
-_--vTotBg_ (default=0.4, float)
-
-_--pHidden_ (default=0.6, float)
-
-_--pCommon_ (default=0.8, float)
-
-
+| Option        | Default       | Datatype | Explanation |
+| ------------- |:-------------:|:--------:| --------|
+| _--seed_       | 0 | int | seed for random number generator |
+| _--nTraits_    | 4 | int | number of simulated phenotypes |
+| _--windowSize_ | 1.5e4 | int | size of causal region |
+| _--vTotR_ | 0.1 | float |   variance explained by the causal region |
+| _--nCausalR_  | 10 | int |   number of causal variants in the region |
+| _--pCommonR_ | 0.8 | float | percentage of shared causal variants |
+| _--vTotBg_ | 0.4 | float  | variance explained by the polygenic background effects |
+| _--pHidden_ | 0.6 | float | residual variance explained by hidden confounders (in %) |
+| _--pCommon_ | 0.8 | float | background and residual signal that is shared across traits (in %) |
 
 different genetic architectures can be simulated and, in particular, the simulation experiments of our paper can be reproduced.
 
