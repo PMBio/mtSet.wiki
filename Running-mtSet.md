@@ -1,8 +1,8 @@
 ## Running mtSet
 
-Once the genetic relatedness matrix, the splitting
+Once the preprocessing step has been used to obtain the genetic relatedness matrix, to fit the null model and to identify the genetic regions to consider in the analysis, the set test can be considered by this command.
 
-     ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 0 --end_wnd 5
+     ./mtSet_analyze --bfile _bfile_ --cfile _cfile_ --pfile _pfile_ --nfile _nfile_--wfile _wfile_ --minSnps 4 --outdir odir --start_wnd 0 --end_wnd 5
 
 where
 * _bfile_ is the base name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
@@ -10,7 +10,7 @@ where
 * _pfile_ is the base name of the phenotype file. The script requires the files nfile.phe containing the phenotype data.
 * _nfile_ is the base name of the null model file. The script requires the files nfile.p0 containing the optimal null model parameters.
 * _wfile_ is the base name of the file containing the windows to be considered in the set test. The script requires the file wfile.wnd.
-* outfile Each window is stored in one line having the following format: index, chromosome, start position, stop position, index of startposition and number of SNPs.
+* _odir_ is the  Each window is stored in one line having the following format: index, chromosome, start position, stop position, index of startposition and number of SNPs.
 * _plot_windows_  if the flag is set, a histogram over the number of markers within a window is generated and saved as wfile.pdf.
 
 ### Merging the preprocessing steps
