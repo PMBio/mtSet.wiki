@@ -1,7 +1,6 @@
 # Postprocessing
 
-After having run mtSet, the result files need to be merged and the p-values to be estimated. 
-This can be done by the following command:
+After running mtSet, the following script can be used to merge the result files and estimate the p-values (p-values are obtained by a parametric fit of the test statics): 
 
     ./mtSet_postprocess --resdir resdir --outfile outfile 
 
