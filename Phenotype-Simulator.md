@@ -12,7 +12,7 @@ where
 * _pfile_ is the name of the output file (pfile.phe,pfile.region). The file pfile.phe contains the phenotypic values (each sample is saved in one row, each trait in one column). The file pfile.region contains the randomly selected causal region (chromsom, start position, end position). 
 If pfile is not specified, the files are saved in the current folder having an automatic generated filename containing the bed filename and the values of all simulation parameters.
 
-By changing the following parameters
+By changing the following parameters different genetic architectures can be simulated and, in particular, the simulation experiments of our paper can be reproduced.
 
 
 | Option        | Default       | Datatype | Explanation |
@@ -27,7 +27,7 @@ By changing the following parameters
 | _--pHidden_ | 0.6 | float | residual variance explained by hidden confounders (in %) |
 | _--pCommon_ | 0.8 | float | background and residual signal that is shared across traits (in %) |
 
-different genetic architectures can be simulated and, in particular, the simulation experiments of our paper can be reproduced.
+
 
 
 
