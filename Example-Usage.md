@@ -13,7 +13,7 @@ Generating covariance matrix:
 
 Simulating phenotype:
 
-    ./mtSet_simPheno --bfile data/1000G_chr22/chrom22 --cfile out/chrom22 --pfile out/pheno.sim
+    ./mtSet_simPheno --bfile ./../data/1000G_chr22/chrom22 --cfile out/chrom22 --pfile out/pheno.sim
 
 Fitting the null model:
 
