@@ -2,7 +2,7 @@
 
 Once the preprocessing step has been used to obtain the genetic relatedness matrix, to fit the null model and to identify the genetic regions to consider in the analysis, the set test can be run by the following analysis script:
 
-     ./mtSet_analyze --bfile _bfile_ --cfile _cfile_ --pfile _pfile_ --nfile _nfile_--wfile _wfile_ --minSnps _minSnps_ -- --start_wnd _start_wnd_ --end_wnd _end_wnd_ outdir _odir_
+     ./mtSet_analyze --bfile bfile --cfile cfile --pfile pfile --nfile nfile --wfile wfile --minSnps minSnps --start_wnd start_wnd --end_wnd end_wnd outdir odir
 
 where
 * _bfile_ is the base name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
