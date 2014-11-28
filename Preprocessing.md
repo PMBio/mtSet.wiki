@@ -5,7 +5,7 @@ Before getting started, we have to compute the sample-to-sample genetic covarian
 ### Computing the Covariance Matrix
 The covariance matrix can be pre-computed by using plink, either using the standard plink software or using our python interface to it:
 
-     python preprocess.py --compute_covariance --plink_path plink_path  --bfile bfile --sim_type sim_type --cfile cfile
+     ./mtSet_preprocess --compute_covariance --plink_path plink_path  --bfile bfile --sim_type sim_type --cfile cfile
 
 where
 * _plink_path_ (default: plink) is a pointer to the [plink software](https://www.cog-genomics.org/plink2) (Version 1.9 or greater must be installed).
@@ -16,7 +16,7 @@ where
 ### Fitting the null model
 To efficiently apply mtSet, it is neccessary to compute the null model beforehand. This can be done with the following command:
 
-     python preprocess.py --fit_null --bfile bfile --cfile cfile --nfile nfile --pfile pfile
+     ./mtSet_preprocess --fit_null --bfile bfile --cfile cfile --nfile nfile --pfile pfile
 
 where
 * _bfile_ is the name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
@@ -27,7 +27,7 @@ where
 ### Precomputing the windows
 For applying our set test, the markers have to be assigned to windows. We provide a method that splits the genome in windows of fixed sizes:
 
-    python preprocess.py --precompute_windows --bfile bfile --wfile wfile --window_size window_size --plot_windows 
+    ./mtSet_preprocess --precompute_windows --bfile bfile --wfile wfile --window_size window_size --plot_windows 
 
 where
 * _bfile_ is the name of of the binary bed file (bfile.bim is required).
@@ -39,7 +39,7 @@ where
 
 Here, we provided the commands to execute the three preprocessing operations individually. However, it is also possible to combine all three steps in a single command:
 
-    python preprocess.py --compute_covariance --fit_null --precompute_windows ...
+    ./mtSet_preprocess --compute_covariance --fit_null --precompute_windows ...
 
 
 
