@@ -3,13 +3,13 @@
 In the following, we give a brief example on how to use mtSet. As a case study, we use the genotypes from the 1000 project (Phase1, 1092 individuals, restricted to chromosome 22)[1] and simulated phenotypes.
 The genotypes can be found in _data/1000G_chrom22_.
 
-Creating output folder:
+Go to the bin folder and create the output folder:
 
     mkdir out
 
 Generating covariance matrix:
 
-    ./bin/mtSet_preprocess --compute_covariance --bfile data/1000G_chr22/chrom22 --cfile out/chrom22 --sim_type RRM
+    ./mtSet_preprocess --compute_covariance --bfile ./../data/1000G_chr22/chrom22 --cfile out/chrom22 --sim_type RRM
 
 Simulating phenotype:
 
