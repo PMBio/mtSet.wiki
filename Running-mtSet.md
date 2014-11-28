@@ -10,7 +10,7 @@ where
 * _pfile_ is the base name of the phenotype file. The script requires the files nfile.phe containing the phenotype data.
 * _nfile_ is the base name of the null model file. The script requires the files nfile.p0 containing the optimal null model parameters.
 * _wfile_ is the base name of the file containing the windows to be considered in the set test. The script requires the file wfile.wnd.
-* _perm_ is the seed used when permuting the genotypes. If no permutation is considered.
+* _perm_ is the seed used when permuting the genotypes. If the option is not specified then no permutation is considered.
 * _odir_ is the directory where results are exported. Each window is stored in one line having the following format: index, chromosome, start position, stop position, index of startposition and number of SNPs.
 * _plot_windows_  if the flag is set, a histogram over the number of markers within a window is generated and saved as wfile.pdf.
 
