@@ -9,7 +9,7 @@ Download genotype data
     unzip 1000G_chr22.zip -d ./../data
     rm 1000G_chr22.zip
 
-- Go to the bin folder, create the output folder, set the filenames and parameters:
+Go to the bin folder, create the output folder, set the filenames and parameters:
 
     mkdir out
     BFILE=./../data/1000G_chr22/chrom22
@@ -21,24 +21,24 @@ Download genotype data
     OUTDIR=./out/results
     OUTFILE=./out/final
 
-- Generating covariance matrix:
+Generating covariance matrix:
 
     ./mtSet_preprocess --compute_covariance --bfile $BFILE --cfile $CFILE 
 
-- Simulating phenotype:
+Simulating phenotype:
 
     ./mtSet_simPheno --bfile $BFILE --cfile $CFILE --pfile $PFILE
 
-- Fitting the null model:
+Fitting the null model:
 
     ./mtSet_preprocess --precompute_windows --fit_null --bfile $BFILE --cfile $CFILE --pfile $PFILE --wfile $WFILE --nfile $NFILE --window_size $WSIZE --plot_windows 
 
-- Running the analysis on the true genotypes:
+Running the analysis on the true genotypes:
 
     ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 0 --end_wnd 5
     ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 5 --end_wnd 10
 
-- Running the analysis on permuted genotypes:
+Running the analysis on permuted genotypes:
 
     for i in `seq 0 1`;
     do
@@ -46,7 +46,7 @@ Download genotype data
     ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 5 --end_wnd 10 --perm $i
     done
 
-- Postprocessing:
+Postprocessing:
 
     ./mtSet_postprocess --resdir $OUTDIR --outfile $OUTFILE 
 
