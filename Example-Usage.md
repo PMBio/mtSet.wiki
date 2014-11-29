@@ -1,7 +1,7 @@
 # Example Usage
 
 In the following, we give a brief example on how to use mtSet. As a case study, we use the genotypes from the 1000 project (Phase1, 1092 individuals, restricted to chromosome 22)[1] and simulated phenotypes.
-The bed file for genotype data can be found [here](http://www.ebi.ac.uk/~casale/1000G_chr22.zip). In the following we assume that the bed, bim and fam file are in the folder _data/1000G_chrom22_.
+The bed file for genotype data can be found [here](http://www.ebi.ac.uk/~casale/1000G_chr22.zip). In the following we assume that the bed, bim and fam files are in the folder _data/1000G_chrom22_.
 
 Go to the bin folder, create the output folder, set the filenames and parameters:
 
