@@ -1,9 +1,15 @@
 # Example Usage
 
 In the following, we give a brief example on how to use mtSet. As a case study, we use the genotypes from the 1000 project (Phase1, 1092 individuals, restricted to chromosome 22)[1] and simulated phenotypes.
-The bed file for genotype data can be found [here](http://www.ebi.ac.uk/~casale/1000G_chr22.zip). In the following we assume that the bed, bim and fam files are in the folder _data/1000G_chrom22_.
 
-Go to the bin folder, create the output folder, set the filenames and parameters:
+- Download genotype data
+
+    wget http://www.ebi.ac.uk/~casale/1000G_chr22.zip
+    mkdir ./../data
+    unzip 1000G_chr22.zip -d ./../data
+    rm 1000G_chr22.zip
+
+- Go to the bin folder, create the output folder, set the filenames and parameters:
 
     mkdir out
     BFILE=./../data/1000G_chr22/chrom22
@@ -15,24 +21,24 @@ Go to the bin folder, create the output folder, set the filenames and parameters
     OUTDIR=./out/results
     OUTFILE=./out/final
 
-Generating covariance matrix:
+- Generating covariance matrix:
 
     ./mtSet_preprocess --compute_covariance --bfile $BFILE --cfile $CFILE 
 
-Simulating phenotype:
+- Simulating phenotype:
 
     ./mtSet_simPheno --bfile $BFILE --cfile $CFILE --pfile $PFILE
 
-Fitting the null model:
+- Fitting the null model:
 
     ./mtSet_preprocess --precompute_windows --fit_null --bfile $BFILE --cfile $CFILE --pfile $PFILE --wfile $WFILE --nfile $NFILE --window_size $WSIZE --plot_windows 
 
-Running the analysis on the true genotypes:
+- Running the analysis on the true genotypes:
 
     ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 0 --end_wnd 5
     ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 5 --end_wnd 10
 
-Running the analysis on permuted genotypes:
+- Running the analysis on permuted genotypes:
 
     for i in `seq 0 1`;
     do
@@ -40,12 +46,14 @@ Running the analysis on permuted genotypes:
     ./mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --outdir $OUTDIR --start_wnd 5 --end_wnd 10 --perm $i
     done
 
-Postprocessing:
+- Postprocessing:
 
     ./mtSet_postprocess --resdir $OUTDIR --outfile $OUTFILE 
 
 
-All commands can be executed at once when running the script ./example.sh.
+The commands for getting the data can be run using the file _demo/get_data.sh_.
+All the other commands can be executed at once when running the script _demo/run_mtSet.sh_.
+_demo/run_all.sh_ runs both the scripts consecutively.
 
 ***
 [1]: Genomes Project, C. et al. An integrated map of genetic variation from 1,092 human genomes. _Nature_ **491**, 56-65 (2012).
