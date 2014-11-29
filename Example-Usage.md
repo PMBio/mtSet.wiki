@@ -50,7 +50,6 @@ Postprocessing:
 
     ./mtSet_postprocess --resdir $OUTDIR --outfile $OUTFILE 
 
-
 The commands for getting the data can be run using the file _demo/get_data.sh_.
 All the other commands can be executed at once when running the script _demo/run_mtSet.sh_.
 _demo/run_all.sh_ runs both the scripts consecutively.
