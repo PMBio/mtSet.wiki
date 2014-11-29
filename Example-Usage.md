@@ -2,7 +2,7 @@
 
 In the following, we give a brief example on how to use mtSet. As a case study, we use the genotypes from the 1000 project (Phase1, 1092 individuals, restricted to chromosome 22)[1] and simulated phenotypes.
 
-- Download genotype data
+Download genotype data
 
     wget http://www.ebi.ac.uk/~casale/1000G_chr22.zip
     mkdir ./../data
