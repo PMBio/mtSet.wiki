@@ -14,4 +14,4 @@ mtSet also requires [Plink 1.9](https://www.cog-genomics.org/plink2), which is u
 
 ## How to use mtSet
 
-We suggest the use of mtSet in a command line interface. After cloning the repositiory, command line scripts can be found in mtSet/bin and a tutorial on how to use them is available [here](https://github.com/PMBio/mtSet/wiki/Tutorial). A brief python demo on how to use mtSet more flexibly is in mtSet/demo.
+After cloning the repository, mtSet can be run from the command line using the scripts in _bin_, as shown in the [tutorial](https://github.com/PMBio/mtSet/wiki/Tutorial). A demo on how to use mtSet in python can be found in _demo_.
