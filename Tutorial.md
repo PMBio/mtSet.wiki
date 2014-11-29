@@ -6,12 +6,3 @@ mtSet is an efficient set implementation for performing genome-wide association 
 * [Phenotype Simulator](https://github.com/PMBio/mtSet/wiki/Phenotype-Simulator)
 * [Running mtSet] (https://github.com/PMBio/mtSet/wiki/Running-mtSet)
 * [Postprocessing](https://github.com/PMBio/mtSet/wiki/Postprocessing)
-
-## Data
-
-
-
-
-
-
-
