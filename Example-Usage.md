@@ -7,7 +7,7 @@ All commands for the data analysis are executed when running the script _demos/r
 _demos/run_all.sh_ runs both the scripts consecutively.
 Next, we give a short summary of the individual steps.
 
-Download genotype data
+Download genotype data:
 
     wget http://www.ebi.ac.uk/~casale/1000G_chr22.zip
     mkdir ./../data
