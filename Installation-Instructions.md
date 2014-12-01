@@ -15,6 +15,10 @@ mtSet can be run from the command line using the scripts in _mtSet_/_bin_ in a p
 
 mtSet can be also installed by using the _setup.py_ file.
 
+## Operating system
+
+mtSet has been tested on Mac Os X and Linux. If you have any trouble installing it, please contact us.
+
 ## How to use mtSet
 
 Please find instructions and examples in the [tutorial](https://github.com/PMBio/mtSet/wiki/Tutorial).
