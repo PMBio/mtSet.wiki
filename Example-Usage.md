@@ -3,9 +3,9 @@
 In the following, we give a brief example on how to use mtSet. As a case study, we use the genotypes from the 1000 project (Phase1, 1092 individuals, restricted to chromosome 22)[1] and simulated phenotypes.
 
 All commands can be found in _demos_. The commands for getting the data only can be run using the file _demos/get_data.sh_.
-ALl steps concerning the data analysis are executed when running the script _demos/run_mtSet.sh_.
+All commands for the data analysis are executed when running the script _demos/run_mtSet.sh_.
 _demos/run_all.sh_ runs both the scripts consecutively.
-In the following, we give a short summary of the individual steps.
+Next, we give a short summary of the individual steps.
 
 Download genotype data
 
