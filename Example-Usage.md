@@ -4,7 +4,7 @@ In the following, we give a brief example on how to use mtSet. As a case study, 
 
 All commands can be found in _demos_. The commands for getting the data can be run using the file _demos/get_data.sh_.
 All commands for the data analysis are executed when running the script _demos/run_mtSet.sh_.
-_demos/run_all.sh_ runs both the scripts consecutively.
+Finally, _demos/run_all.sh_ runs both the scripts consecutively.
 Next, we give a short summary of the individual steps.
 
 Download genotype data:
