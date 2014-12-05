@@ -3,7 +3,7 @@
 Before getting started, we have to compute the sample-to-sample genetic covariance matrix, assign the markers to windows and estimate the trait-to-trait covariance matrices on the null model.
 
 ### Computing the Covariance Matrix
-The covariance matrix can be pre-computed by either using plink 
+The covariance matrix can be pre-computed as follows:
 
      ./mtSet_preprocess --compute_covariance --plink_path plink_path  --bfile bfile  --cfile cfile
 
