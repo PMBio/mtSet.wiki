@@ -5,11 +5,11 @@ Once the preprocessing step has been used to obtain the genetic relatedness matr
      ./mtSet_analyze --bfile bfile --cfile cfile --pfile pfile --nfile nfile --wfile wfile --ffile ffile --minSnps minSnps --start_wnd start_wnd --end_wnd end_wnd --resdir rdir --trait_idx traitIdx
 
 where
-* _bfile_ is the base name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
-* _cfile_ is the base name of the covariance matrix file. The script requires the files: cfile.cov, containing the the genetic relatedness matrix and cfile.cov.id, containing the corresponding sample identifiers.
-* _pfile_ is the base name of the phenotype file. The script requires the file pfile.phe containing the phenotype data.
-* _nfile_ is the base name of the null model file. The script requires the file nfile.p0 containing the optimal null model parameters.
-* _wfile_ is the base name of the file containing the windows to be considered in the set test. The script requires the file wfile.wnd.
+* _bfile_ is the base name of of the binary bed file (_bfile_.bed,_bfile_.bim,_bfile_.fam are required).
+* _cfile_ is the base name of the covariance matrix file. The script requires the files: _cfile_.cov, containing the the genetic relatedness matrix and cfile.cov.id, containing the corresponding sample identifiers.
+* _pfile_ is the base name of the phenotype file. The script requires the file _pfile_.phe containing the phenotype data.
+* _nfile_ is the base name of the null model file. The script requires the file _nfile_.p0 containing the optimal null model parameters.
+* _wfile_ is the base name of the file containing the windows to be considered in the set test. The script requires the file _wfile_.wnd.
 * _ffile_ is the name of the file containing the covariates. Each covariate is saved in one column.
 * _perm_ is the seed used when permuting the genotypes. If the option is not specified then no permutation is considered.
 * _start_wnd_ is the index of the start window
