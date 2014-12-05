@@ -23,7 +23,7 @@ where
 * _nfile_ is the base name of the output file. The estimated parameters are saved in _nfile_.p0, the negative log likelihood ratio in _nfile_.nll0, the trait-to-trait genetic covariance matrix in _nfile_.cg0 and the trait-to-trait residual covariance matrix in _nfile_.cn0.
 * _pfile_ is the base name of the phenotype file.
 
-Notice that phenotype are standardized prior to model fitting.
+Notice that phenotypes are standardized prior to model fitting.
 
 ### Precomputing the windows
 For applying our set test, the markers have to be assigned to windows. We provide a method that splits the genome in windows of fixed sizes:
