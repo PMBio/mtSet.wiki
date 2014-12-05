@@ -26,6 +26,9 @@ By changing the following parameters different genetic architectures can be simu
 | _--vTotBg_ | 0.4 | float  | variance explained by the polygenic background effects |
 | _--pHidden_ | 0.6 | float | residual variance explained by hidden confounders (in %) |
 | _--pCommon_ | 0.8 | float | background and residual signal that is shared across traits (in %) |
+| _--chrom | None | int | specifies the chromosome of the causal region |
+| _--minPos | None | int | specifies the min. chromosomal position of the causal region (in basepairs) |
+| _--maxPos | None | int | specifies the max. chromosomal position of the causal region (in basepairs) |
 
 
 
