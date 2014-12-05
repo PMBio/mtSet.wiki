@@ -10,12 +10,12 @@ where
 * _pfile_ is the base name of the phenotype file. The script requires the file pfile.phe containing the phenotype data.
 * _nfile_ is the base name of the null model file. The script requires the file nfile.p0 containing the optimal null model parameters.
 * _wfile_ is the base name of the file containing the windows to be considered in the set test. The script requires the file wfile.wnd.
-* _ffile_ is the name of the file containing the covariates. Each covariate is saved in one column (default: None).
+* _ffile_ is the name of the file containing the covariates. Each covariate is saved in one column.
 * _perm_ is the seed used when permuting the genotypes. If the option is not specified then no permutation is considered.
 * _start_wnd_ is the index of the start window
 * _end_wnd_ is the index of the end window
 * _minSnps_ if set only windows containing at least _minSnps_ are considered in the analysis
 * _rdir_ is the directory to which the results are exported. The results are exported in the folder _rdir_/_perm_ if a permutation seed has been set, otherwise in the folder _rdir_/test. The output file is named _start_wnd_end_wnd_.res and contains results in the following format: window index, chromosome, start position, stop position, index of startposition, number of SNPs and log likelihood ratio.
-* _trait_idx_ can be used to specify a subset of the phenotypes. If more than one phenotype is selected, the phenotypes have to seperated by commas. For instance _trait_idx_ 3,4 selects the phenotypes saved in the forth and fifth column (indexing starts with zero).
+* _trait_idx_ can be used to specify a subset of the phenotypes. If more than one phenotype is selected, the phenotypes have to be seperated by commas. For instance _trait_idx_ 3,4 selects the phenotypes saved in the forth and fifth column (indexing starts with zero).
 
 Notice that phenotypes are standardized prior to model fitting.
