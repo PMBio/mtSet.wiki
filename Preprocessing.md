@@ -33,7 +33,7 @@ For applying our set test, the markers have to be assigned to windows. We provid
 
 where
 * _bfile_ is the base name of of the binary bed file (_bfile_.bim is required).
-* _window_size_ is the size of the window (in basepairs). The default value is 100kb.
+* _window_size_ is the size of the window (in basepairs). The default value is 30kb.
 * _wfile_ is the base name of the output file. If not specified, the file is saved as _bfile_.window_size.wnd in the current folder. Each window is stored in one line having the following format: index, chromosome, start position, stop position, index of startposition and number of SNPs.
 * _plot_windows_  if the flag is set, a histogram over the number of markers within a window is generated and saved as _wfile_.pdf.
 
