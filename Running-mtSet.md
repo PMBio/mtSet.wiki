@@ -6,7 +6,7 @@ Once the preprocessing step has been used to obtain the genetic relatedness matr
 
 where
 * _bfile_ is the base name of of the binary bed file (_bfile_.bed,_bfile_.bim,_bfile_.fam are required).
-* _cfile_ is the base name of the covariance matrix file. The script requires the files: _cfile_.cov, containing the the genetic relatedness matrix and cfile.cov.id, containing the corresponding sample identifiers.
+* _cfile_ is the base name of the covariance matrix file. The script requires the files: _cfile_.cov, containing the the genetic relatedness matrix and _cfile_.cov.id, containing the corresponding sample identifiers.
 * _pfile_ is the base name of the phenotype file. The script requires the file _pfile_.phe containing the phenotype data.
 * _nfile_ is the base name of the null model file. The script requires the file _nfile_.p0 containing the optimal null model parameters.
 * _wfile_ is the base name of the file containing the windows to be considered in the set test. The script requires the file _wfile_.wnd.
