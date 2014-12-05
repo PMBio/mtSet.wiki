@@ -8,7 +8,7 @@ In the following, we give a short summary of the individual steps.
 Go to the bin folder, create the output folder, set the filenames and parameters:
 
     mkdir out
-    BFILE=./../data/1000G_chr22/chrom22_subsample20_maf0.10 #specify here bed basename
+    BFILE=./../data/1000G_chr22/chrom22_subsample20_maf0.10 #specify bed basename here
     CFILE=./out/chrom22
     PFILE=./out/pheno
     WFILE=./out/windows
