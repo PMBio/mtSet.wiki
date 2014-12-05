@@ -37,9 +37,9 @@ Running the analysis on the true genotypes:
 Running the analysis on permuted genotypes:
 
     for i in `seq 0 10`;
-do
-./../mtSet/bin/mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --resdir $RESDIR --start_wnd 0 --end_wnd 100 --perm $i
-done
+    do
+    ./../mtSet/bin/mtSet_analyze --bfile $BFILE --cfile $CFILE --pfile $PFILE --nfile $NFILE --wfile $WFILE --minSnps 4 --resdir $RESDIR --start_wnd 0 --end_wnd 100 --perm $i
+    done
 
 Postprocessing:
 
