@@ -18,12 +18,12 @@ To efficiently apply mtSet, it is neccessary to compute the null model beforehan
      ./mtSet_preprocess --fit_null --bfile bfile --cfile cfile --nfile nfile --pfile pfile
 
 where
-* _bfile_ is the base name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
-* _cfile_ is the base name of the covariance file (cfile.cov).
-* _nfile_ is the base name of the output file. The estimated parameters are saved in nfile.p0, the negative log likelihood ratio in nfile.nll0, the trait-to-trait genetic covariance matrix in nfile.cg0 and the trait-to-trait residual covariance matrix in nfile.cn0.
+* _bfile_ is the base name of of the binary bed file (_bfile_.bed,_bfile_.bim,_bfile_.fam are required).
+* _cfile_ is the base name of the covariance file (_cfile_.cov).
+* _nfile_ is the base name of the output file. The estimated parameters are saved in _nfile_.p0, the negative log likelihood ratio in _nfile_.nll0, the trait-to-trait genetic covariance matrix in _nfile_.cg0 and the trait-to-trait residual covariance matrix in _nfile_.cn0.
 * _pfile_ is the base name of the phenotype file.
 
-Notice that phenotype are standardized prior to fitting the model.
+Notice that phenotype are standardized prior to model fitting.
 
 ### Precomputing the windows
 For applying our set test, the markers have to be assigned to windows. We provide a method that splits the genome in windows of fixed sizes:
@@ -31,10 +31,10 @@ For applying our set test, the markers have to be assigned to windows. We provid
     ./mtSet_preprocess --precompute_windows --bfile bfile --wfile wfile --window_size window_size --plot_windows 
 
 where
-* _bfile_ is the base name of of the binary bed file (bfile.bim is required).
+* _bfile_ is the base name of of the binary bed file (_bfile_.bim is required).
 * _window_size_ is the size of the window (in basepairs). The default value is 100kb.
-* _wfile_ is the base name of the output file. If not specified, the file is saved as bfile.window_size.wnd in the current folder. Each window is stored in one line having the following format: index, chromosome, start position, stop position, index of startposition and number of SNPs.
-* _plot_windows_  if the flag is set, a histogram over the number of markers within a window is generated and saved as wfile.pdf.
+* _wfile_ is the base name of the output file. If not specified, the file is saved as _bfile_.window_size.wnd in the current folder. Each window is stored in one line having the following format: index, chromosome, start position, stop position, index of startposition and number of SNPs.
+* _plot_windows_  if the flag is set, a histogram over the number of markers within a window is generated and saved as _wfile_.pdf.
 
 ### Merging the preprocessing steps
 
