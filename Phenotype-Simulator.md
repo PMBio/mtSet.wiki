@@ -20,7 +20,7 @@ By changing the following parameters different genetic architectures can be simu
 | _--seed_       | 0 | int | seed for random number generator |
 | _--nTraits_    | 4 | int | number of simulated phenotypes |
 | _--windowSize_ | 1.5e4 | int | size of causal region |
-| _--vTotR_ | 0.1 | float |   variance explained by the causal region |
+| _--vTotR_ | 0.05 | float |   variance explained by the causal region |
 | _--nCausalR_  | 10 | int |   number of causal variants in the region |
 | _--pCommonR_ | 0.8 | float | percentage of shared causal variants |
 | _--vTotBg_ | 0.4 | float  | variance explained by the polygenic background effects |
