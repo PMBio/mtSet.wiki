@@ -2,8 +2,10 @@
 
 
 ## Requirements
-#### Plink 1.9
-mtSet requires [Plink 1.9](https://www.cog-genomics.org/plink2), which is used to calculate the genetic relatedness matrix from bed genotype files.
+
+mtSet requires Python 2.7 with scipy, h5py, numpy, pylab.
+
+We suggest also installing [Plink 1.9](https://www.cog-genomics.org/plink2), which is used by mtSet to efficiently calculate the genetic relatedness matrix from bed genotype files. If Plink 1.9 is not found, mtSet uses a slower python implementation to calculate the relatedness matrix.
 
 ## Installation
 
