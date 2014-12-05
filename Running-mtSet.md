@@ -16,4 +16,4 @@ where
 * _end_wnd_ is the index of the end window
 * _minSnps_ if set only windows containing at least _minSnps_ are considered in the analysis
 * _rdir_ is the directory to which the results are exported. The results are exported in the folder _rdir_/_perm_ if a permutation seed has been set, otherwise in the folder _rdir_/test. The output file is named _start_wnd_end_wnd_.res and contains results in the following format: window index, chromosome, start position, stop position, index of startposition, number of SNPs and log likelihood ratio.
-* _trait_idx_ can be used to specify a subset of the phenotypes. If more than one phenotype is selected, the phenotypes have to seperated by commas. For instance __trait_idx_ 3,4 selects the phenotypes saved in the forth and fifth column (indexing starts with zero).
+* _trait_idx_ can be used to specify a subset of the phenotypes. If more than one phenotype is selected, the phenotypes have to seperated by commas. For instance _trait_idx_ 3,4 selects the phenotypes saved in the forth and fifth column (indexing starts with zero).
