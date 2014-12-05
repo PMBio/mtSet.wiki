@@ -2,7 +2,7 @@
 
 Once the preprocessing step has been used to obtain the genetic relatedness matrix, to fit the null model and to identify the genetic regions to be considered in the analysis, the set test can be run by the following analysis script:
 
-     ./mtSet_analyze --bfile bfile --cfile cfile --pfile pfile --nfile nfile --wfile wfile --minSnps minSnps --start_wnd start_wnd --end_wnd end_wnd --outdir odir
+     ./mtSet_analyze --bfile bfile --cfile cfile --pfile pfile --nfile nfile --wfile wfile --minSnps minSnps --start_wnd start_wnd --end_wnd end_wnd --outres rdir
 
 where
 * _bfile_ is the base name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
@@ -14,4 +14,4 @@ where
 * _start_wnd_ is the index of the start window
 * _end_wnd_ is the index of the end window
 * _minSnps_ if set only windows containing at least _minSnps_ are considered in the analysis
-* _odir_ is the directory to which the results are exported. The results are exported in the folder _odir_/_perm_ if a permutation seed has been set, otherwise in the folder _odir_/test. The output file is named _start_wnd_end_wnd_.res and contains results in the following format: window index, chromosome, start position, stop position, index of startposition, number of SNPs and log likelihood ratio.
+* _rdir_ is the directory to which the results are exported. The results are exported in the folder _rdir_/_perm_ if a permutation seed has been set, otherwise in the folder _rdir_/test. The output file is named _start_wnd_end_wnd_.res and contains results in the following format: window index, chromosome, start position, stop position, index of startposition, number of SNPs and log likelihood ratio.
