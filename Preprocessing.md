@@ -24,6 +24,7 @@ where
 * _pfile_ is the base name of the phenotype file.
 * _ffile_ is the name of the file containing the covariates. Each covariate is saved in one column
 * _trait_idx_ can be used to specify a subset of the phenotypes. If more than one phenotype is selected, the phenotypes have to be seperated by commas. For instance --_trait_idx 3,4_ selects the phenotypes saved in the forth and fifth column (indexing starts with zero).
+
 Notice that phenotypes are standardized prior to model fitting.
 
 ### Precomputing the windows
