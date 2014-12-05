@@ -8,9 +8,9 @@ The simulator requires as input the genotypes and the relatedness component:
 
 where
 * _bfile_ is the name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
-* _cfile_ is the name of the covariance matrix file (cfile.cov,cfile.cov.id are required). If none is specified, the covariance matrix is expected to be in the current folder, having the same filename as the bed file. 
-* _pfile_ is the name of the output file (pfile.phe,pfile.region). The file pfile.phe contains the phenotypic values (each sample is saved in one row, each trait in one column). The file pfile.region contains the randomly selected causal region (chromsom, start position, end position). 
-If pfile is not specified, the files are saved in the current folder having an automatic generated filename containing the bed filename and the values of all simulation parameters.
+* _cfile_ is the name of the covariance matrix file (_cfile_.cov,_cfile_.cov.id are required). If none is specified, the covariance matrix is expected to be in the current folder, having the same filename as the bed file. 
+* _pfile_ is the name of the output file (_pfile_.phe,_pfile_.region). The file _pfile_.phe contains the phenotypic values (each sample is saved in one row, each trait in one column). The file _pfile_.region contains the randomly selected causal region (chromsom, start position, end position). 
+If _pfile_ is not specified, the files are saved in the current folder having an automatic generated filename containing the bed filename and the values of all simulation parameters.
 
 By changing the following parameters different genetic architectures can be simulated and, in particular, the simulation experiments of our paper can be reproduced.
 
