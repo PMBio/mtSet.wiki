@@ -7,4 +7,4 @@ mtSet is an efficient set implementation for performing genome-wide association 
 * [Running mtSet] (https://github.com/PMBio/mtSet/wiki/Running-mtSet)
 * [Postprocessing](https://github.com/PMBio/mtSet/wiki/Postprocessing)
 
-An short demo can be found [here](https://github.com/PMBio/mtSet/wiki/Example-Usage).
+A short demo can be found [here](https://github.com/PMBio/mtSet/wiki/Example-Usage).
