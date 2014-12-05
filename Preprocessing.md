@@ -20,7 +20,7 @@ To efficiently apply mtSet, it is neccessary to compute the null model beforehan
 where
 * _bfile_ is the base name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
 * _cfile_ is the base name of the covariance file (cfile.cov).
-* _nfile_ is the base name of the output file. The estimated parameters are saved in nfile.p0, the trait-to-trait genetic covariance matrix in nfile.cg0 and the trait-to-trait residual covariance matrix in nfile.cn0.
+* _nfile_ is the base name of the output file. The estimated parameters are saved in nfile.p0, the negative log likelihood ratio of the null model in nfile.nll0 the trait-to-trait genetic covariance matrix in nfile.cg0 and the trait-to-trait residual covariance matrix in nfile.cn0.
 * _pfile_ is the base name of the phenotype file. 
 
 ### Precomputing the windows
