@@ -9,8 +9,8 @@ The covariance matrix can be pre-computed by using plink, either using the stand
 
 where
 * _plink_path_ (default: plink) is a pointer to the [plink software](https://www.cog-genomics.org/plink2) (Version 1.9 or greater must be installed).
-* _bfile_ is the base name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
-* _cfile_ is the base name of the output file. If none is specified, the covariance matrix will be written to bfile.cov in the current folder. If a filename is specified, the suffix .cov is automically added. The identifiers of the individuals are written to the file cfile.cov.id, located in the same folder as the .cov-file.
+* _bfile_ is the base name of of the binary bed file (_bfile_.bed,_bfile_.bim,_bfile_.fam are required).
+* _cfile_ is the base name of the output file. The relatedness matrix will be written to _bfile_.cov while the identifiers of the individuals are written to the file _cfile_.cov.id. The eigenvalue decomposition of the matrix is saved in the files _cfile_.cov.eval (eigenvalues) and _cfile_.cov.evec (eigenvectors). If _cfile_ is not specified, the files will be exported in the current dir with names _bfile_.cov, _bfile_.cov.id, _bfile_.cov.eval, _bfile_.cov.evec.
 
 ### Fitting the null model
 To efficiently apply mtSet, it is neccessary to compute the null model beforehand. This can be done with the following command:
@@ -20,8 +20,10 @@ To efficiently apply mtSet, it is neccessary to compute the null model beforehan
 where
 * _bfile_ is the base name of of the binary bed file (bfile.bed,bfile.bim,bfile.fam are required).
 * _cfile_ is the base name of the covariance file (cfile.cov).
-* _nfile_ is the base name of the output file. The estimated parameters are saved in nfile.p0, the negative log likelihood ratio of the null model in nfile.nll0 the trait-to-trait genetic covariance matrix in nfile.cg0 and the trait-to-trait residual covariance matrix in nfile.cn0.
-* _pfile_ is the base name of the phenotype file. 
+* _nfile_ is the base name of the output file. The estimated parameters are saved in nfile.p0, the negative log likelihood ratio of the null model in nfile.nll0, the trait-to-trait genetic covariance matrix in nfile.cg0 and the trait-to-trait residual covariance matrix in nfile.cn0.
+* _pfile_ is the base name of the phenotype file.
+
+Notice that phenotype are standardized prior to fitting the model.
 
 ### Precomputing the windows
 For applying our set test, the markers have to be assigned to windows. We provide a method that splits the genome in windows of fixed sizes:
