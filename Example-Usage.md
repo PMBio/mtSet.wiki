@@ -45,6 +45,7 @@ Postprocessing:
 
     ./../mtSet/bin/mtSet_postprocess --resdir $RESDIR --outfile $OUTFILE --manhattan_plot
 
+Running the complete analysis takes approximately 15 minutes on a standard notebook.
 
 ***
 [1]: Genomes Project, C. et al. An integrated map of genetic variation from 1,092 human genomes. _Nature_ **491**, 56-65 (2012).
