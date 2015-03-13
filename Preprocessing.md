@@ -12,6 +12,16 @@ where
 * _bfile_ is the base name of of the binary bed file (_bfile_.bed,_bfile_.bim,_bfile_.fam are required).
 * _cfile_ is the base name of the output file. The relatedness matrix will be written to _cfile_.cov while the identifiers of the individuals are written to the file _cfile_.cov.id. The eigenvalue decomposition of the matrix is saved in the files _cfile_.cov.eval (eigenvalues) and _cfile_.cov.evec (eigenvectors). If _cfile_ is not specified, the files will be exported to the current directory with the following filenames _bfile_.cov, _bfile_.cov.id, _bfile_.cov.eval, _bfile_.cov.evec.
 
+### Precomputing the Principal Components from the Covariance Matrix
+The covariance matrix can be pre-computed as follows:
+
+     ./mtSet_preprocess --compute_PCs k --ffile bfile  --cfile cfile
+
+where
+* _k_ is the number of top principal components that are saved
+* _bfile_ is the base name of of the covariance file
+* _ffile_ is the name of the fixed effects file, to which the principal components are written to.
+
 ### Fitting the null model
 To efficiently apply mtSet, it is neccessary to compute the null model beforehand. This can be done with the following command:
 
