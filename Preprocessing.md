@@ -19,8 +19,8 @@ To efficiently apply mtSet, it is neccessary to compute the null model beforehan
 
 where
 * _bfile_ is the base name of of the binary bed file (_bfile_.bed,_bfile_.bim,_bfile_.fam are required).
-* _cfile_ is the base name of the covariance file and its eigen decomposition (_cfile_.cov, _cfile_.cov.eval and _cfile_.cov.evec).
-* _nfile_ is the base name of the output file. The estimated parameters are saved in _nfile_.p0, the negative log likelihood ratio in _nfile_.nll0, the trait-to-trait genetic covariance matrix in _nfile_.cg0 and the trait-to-trait residual covariance matrix in _nfile_.cn0. If _cfile_ is not set, the relatedness component is omitted.
+* _cfile_ is the base name of the covariance file and its eigen decomposition (_cfile_.cov, _cfile_.cov.eval and _cfile_.cov.evec). If _cfile_ is not set, the relatedness component is omitted from the model.
+* _nfile_ is the base name of the output file. The estimated parameters are saved in _nfile_.p0, the negative log likelihood ratio in _nfile_.nll0, the trait-to-trait genetic covariance matrix in _nfile_.cg0 and the trait-to-trait residual covariance matrix in _nfile_.cn0. 
 * _pfile_ is the base name of the phenotype file.
 * _ffile_ is the name of the file containing the covariates. Each covariate is saved in one column
 * _trait_idx_ can be used to specify a subset of the phenotypes. If more than one phenotype is selected, the phenotypes have to be seperated by commas. For instance --_trait_idx 3,4_ selects the phenotypes saved in the forth and fifth column (indexing starts with zero).
