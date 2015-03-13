@@ -15,12 +15,13 @@ where
 ### Precomputing the Principal Components from the Covariance Matrix
 The covariance matrix can be pre-computed as follows:
 
-     ./mtSet_preprocess --compute_PCs k --ffile bfile  --cfile cfile
+     ./mtSet_preprocess --compute_PCs k --ffile ffile  --cfile cfile
 
 where
 * _k_ is the number of top principal components that are saved
-* _bfile_ is the base name of of the covariance file
 * _ffile_ is the name of the fixed effects file, to which the principal components are written to.
+* _cfile_ is the base name of of the covariance file
+
 
 ### Fitting the null model
 To efficiently apply mtSet, it is neccessary to compute the null model beforehand. This can be done with the following command:
