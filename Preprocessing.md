@@ -18,8 +18,8 @@ The principal components can be pre-computed as follows:
      ./mtSet_preprocess --compute_PCs k --plink_path plink_path --ffile ffile  --bfile bfile
 
 where
-* _plink_path_ (default: plink) is a pointer to the [plink software](https://www.cog-genomics.org/plink2) (Version 1.9 or greater must be installed). If not set, a python genotype reader is employed. We strongly recommend using the plink reader for large datasets.
 * _k_ is the number of top principal components that are saved
+* _plink_path_ (default: plink) is a pointer to the [plink software](https://www.cog-genomics.org/plink2) (Version 1.9 or greater must be installed). If not set, a python genotype reader is employed. We strongly recommend using the plink reader for large datasets.
 * _ffile_ is the name of the fixed effects file, to which the principal components are written to.
 * _bfile_ is the base name of of the binary bed file (_bfile_.bed,_bfile_.bim,_bfile_.fam are required).
 
