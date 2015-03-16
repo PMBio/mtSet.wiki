@@ -52,7 +52,7 @@ where
 
 ### Merging the preprocessing steps
 
-Here, we provided the commands to execute the three preprocessing operations individually. However, it is also possible to combine all three steps in a single command:
+Here, we provided the commands to execute the three preprocessing operations individually. However, it is also possible to combine all steps in a single command:
 
     ./mtSet_preprocess --compute_covariance --fit_null --precompute_windows ...
 
